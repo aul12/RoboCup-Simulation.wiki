@@ -12,3 +12,21 @@
 |robot_line()                                              |
 | ---------------------------------------------------------|
 |Get the angle of the line under the robot (-1 if in field)|
+##Distance
+|robot_distance(direction)                                                  |
+|---------------------------------------------------------------------------|
+|Get the distance to the wall in the specified direction (Direction.LEFT...)|
+
+#Actuators
+##Move the robot
+|move_robot(angle, speed)                                                      |
+|------------------------------------------------------------------------------|
+|Move the robot in the specified direction with a specified speed (-100 to 100)|
+##Dribbler
+|enable_dribbler(power)     |
+|---------------------------|
+|Enable/Disable the Dribbler|
+##Shoot
+|shoot()       |
+|--------------|
+|Shoot the ball|
