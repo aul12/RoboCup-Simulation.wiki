@@ -8,6 +8,10 @@
 |robot_ball_angle()                 |
 | ----------------------------------|
 |Returns the angle to the ball (deg)|
+###Ball in Dribbler
+|robot_ball_in_dribbler()                        |
+| -----------------------------------------------|
+|Returns a boolean if the ball is in the dribbler|
 ##Line-Sensors
 |robot_line()                                              |
 | ---------------------------------------------------------|
